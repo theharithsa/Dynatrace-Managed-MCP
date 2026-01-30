@@ -174,6 +174,30 @@ Create `.vscode/mcp.json` in your workspace:
 
 ---
 
+### GitHub Copilot CLI Configuration
+
+Create or edit `~/.copilot/mcp-config.json`:
+
+```json
+{
+  "mcpServers": {
+    "dynatrace-managed": {
+      "command": "npx",
+      "args": ["@theharithsa/dynatrace-managed-mcp-server"],
+      "env": {
+        "DYNATRACE_MANAGED_URL": "https://your-cluster.dynatrace.com",
+        "DYNATRACE_ENVIRONMENT_ID": "your-environment-id",
+        "DYNATRACE_API_TOKEN": "dt0c01.xxxxx"
+      }
+    }
+  }
+}
+```
+
+For more information, see the [GitHub Copilot CLI documentation](https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli).
+
+---
+
 ### Full Configuration with OpenTelemetry
 
 ```json
